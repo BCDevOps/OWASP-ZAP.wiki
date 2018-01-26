@@ -28,4 +28,4 @@ podTemplate(label: 'owasp-zap', name: 'owasp-zap', serviceAccount: 'jenkins', cl
 
 ## Notes:
 * Requires the Publish HTML Plugin to be installed in JENKINS in order to publish the results in Jenkins.
-* Reports don't display 'nicely': Jenkins by default restricts what webpages are allowed to do. To relax these restrictions see https://wiki.jenkins.io/display/JENKINS/Configuring+Content+Security+Policy. One can pass the "-Dhudson.model.DirectoryBrowserSupport.CSP=" setting via the environment variable called JAVA_OPTS_EXT to JENKINS.
+* Reports don't display 'nicely': Jenkins by default restricts what webpages are allowed to do. To relax these restrictions see https://wiki.jenkins.io/display/JENKINS/Configuring+Content+Security+Policy. One can pass the "-Dhudson.model.DirectoryBrowserSupport.CSP=" setting via environment variable. Example: Var-Name: JAVA_OPTS value: -XX:MaxMetaspaceSize=512m -Dhudson.model.DirectoryBrowserSupport.CSP=
