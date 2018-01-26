@@ -1,4 +1,4 @@
-Jenkins Example Pipeline to run a ZAP test:
+## Jenkins Example Pipeline to run a ZAP test:
 ```
 //See https://github.com/jenkinsci/kubernetes-plugin
 podTemplate(label: 'owasp-zap', name: 'owasp-zap', serviceAccount: 'jenkins', cloud: 'openshift', containers: [
@@ -26,4 +26,6 @@ podTemplate(label: 'owasp-zap', name: 'owasp-zap', serviceAccount: 'jenkins', cl
 }
 ```
 
-Note: This requires the Publish HTML Plugin to be installed in JENKINS.
+## Notes:
+* Requires the Publish HTML Plugin to be installed in JENKINS in order to publish the results in Jenkins.
+* Reports don't display 'nicely': Jenkins by default restricts what webpages are allowed to do. To relax these restrictions see https://wiki.jenkins.io/display/JENKINS/Configuring+Content+Security+Policy.
